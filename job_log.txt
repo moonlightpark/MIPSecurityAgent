@@ -1,0 +1,57 @@
+## 작업 로그
+
+### 2026-02-13 17:51
+- **작업**: program.md 파일 번역 (영문 → 한국어)
+- **파일**: /Users/byoungsoo/projects/mip/.windsurf/rules/program.md
+- **내용**: 4-25번 라인의 MIP SDK 개발 가이드를 한국어로 번역
+  - macOS 트레이 애플리케이션 개발 개요
+  - 개발 사전 요구사항 (MIP SDK, Xcode, IPIA 계약, Azure 등록)
+  - 핵심 MIP SDK 구성 요소 (File SDK, Policy SDK, Protection SDK)
+  - 구현 워크플로우 (SDK 초기화, 인증, UI, 액션 처리)
+  - macOS 제한 사항 (파일 지원, 아키텍처)
+- **상태**: 완료
+
+### 2026-02-13 17:53
+- **작업**: MIP Security Agent 프로젝트 초기 설정
+- **내용**: macOS 트레이 애플리케이션 프로젝트 구조 생성
+  
+#### 생성된 파일 및 디렉토리:
+1. **프로젝트 구조**
+   - MIPSecurityAgent/Sources/ - Swift 소스 코드
+   - MIPSecurityAgent/Bridge/ - Objective-C++ 브리지
+   - MIPSecurityAgent/Resources/ - 리소스 파일
+   - MIPSecurityAgent/SDK/ - MIP SDK 라이브러리 (별도 다운로드 필요)
+
+2. **핵심 소스 파일**
+   - AppDelegate.swift - 메인 애플리케이션 로직, 트레이 UI
+   - Config.swift - Azure 설정 (Client ID, Tenant ID)
+   - MIPBridge.swift - Swift 래퍼
+   - MIPBridge.h - Objective-C 헤더
+   - MIPBridge.mm - Objective-C++ 구현 (MIP SDK 통합)
+   - MIPSecurityAgent-Bridging-Header.h - Swift-ObjC 브리징
+
+3. **설정 파일**
+   - Info.plist - 앱 메타데이터 (트레이 앱 설정 포함)
+   - .gitignore - Git 제외 파일 목록
+
+4. **문서**
+   - README.md - 프로젝트 개요, 기능, 개발 환경, 구조 설명
+   - SETUP_GUIDE.md - 단계별 설정 가이드 (Azure 등록, SDK 다운로드, Xcode 설정)
+
+#### 구현된 기능:
+- ✅ macOS 메뉴바 트레이 아이콘 및 메뉴
+- ✅ 파일 보호 적용 UI
+- ✅ 레이블 확인 UI
+- ✅ MIP SDK 초기화 프레임워크
+- ✅ Objective-C++ 브리지 구조
+- ✅ 비동기 작업 처리
+
+#### 다음 단계:
+1. MIP SDK 다운로드 및 설치 (MIPSecurityAgent/SDK/)
+2. Azure AD 앱 등록 및 Client ID/Tenant ID 획득
+3. Config.swift에 Azure 정보 입력
+4. Xcode 프로젝트 생성 및 빌드 설정
+5. 실제 MIP SDK API 통합 (MIPBridge.mm)
+6. MSAL 인증 구현
+
+- **상태**: 완료 (프로젝트 초기 구조 및 스켈레톤 코드)

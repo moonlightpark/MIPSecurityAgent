@@ -1,0 +1,56 @@
+# Xcode
+*.xcodeproj
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+*.xcuserstate
+*.xcuserdatad
+DerivedData/
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Swift
+*.swiftmodule
+*.swiftdoc
+
+# MIP SDK (다운로드 필요)
+MIPSecurityAgent/SDK/lib/
+MIPSecurityAgent/SDK/include/
+MIPSecurityAgent/SDK/bins/
+MIPSecurityAgent/SDK/*.zip
+MIPSecurityAgent/SDK/samples/
+MIPSecurityAgent/SDK/_manifest/
+MIPSecurityAgent/SDK/*.txt
+MIPSecurityAgent/SDK/*.rtf
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# Windsurf
+.windsurf/
+
+# Azure 설정 (보안)
+Config.swift.local
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 빌드 결과물
+*.app
+*.dSYM.zip
+*.dSYM
+
+# 임시 파일
+*.log
+*.tmp
+*~
+
+# IDE
+.vscode/
+.idea/
+
